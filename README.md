@@ -63,14 +63,15 @@ This repository accompanies our survey *Survey of Natural-Language Relevance Rat
 - **(TFRank)** *TFRank: Think-Free Reasoning Enables Practical Pointwise LLM Ranking* `AAAI 2026`  
   [[Paper](https://arxiv.org/abs/2508.09539)] <!-- TODO: add GitHub link (sheet: code and data released) -->
 - **(Rank-R1)** *Rank-R1: Enhancing Reasoning in LLM-based Document Rerankers via Reinforcement Learning* `SIGIR 2026`  
-  [[Paper](https://arxiv.org/abs/2503.06034)] [[GitHub](https://github.com/ielab/llm-rankers)]
-<!-- ERank (arXiv 2509.00520) is Context pending a Core decision; add here if promoted -->
+  [[Paper](https://arxiv.org/abs/2503.06034)] [[GitHub](https://github.com/ielab/llm-rankers/tree/main/Rank-R1)]
+- **(ERank)** *ERank: Fusing Supervised Fine-Tuning and Reinforcement Learning for Effective and Efficient Text Reranking* `arXiv 2025` <!-- Context in sheet (X12); Core decision pending; no venue on arXiv page -->  
+  [[Paper](https://arxiv.org/abs/2509.00520)] <!-- TODO: add GitHub link if released (none listed on arXiv page) -->
 
 ### Reasoning vs. Direct Reranking
 - *Don't "Overthink" Passage Reranking: Is Reasoning Truly Necessary?* `arXiv 2025` <!-- verify venue (sheet: 2026 version exists) -->  
   [[Paper](https://arxiv.org/abs/2505.16886)] [[GitHub](https://github.com/nourj98/dont-overthink-reranking)]
-- *Rethinking Reasoning in Document Ranking: Why Chain-of-Thought Falls Short* `ICLR 2026`  
-  [[Paper](https://arxiv.org/abs/2510.08985)]
+- **(Rethinking Reasoning)** *Rethinking Reasoning in Document Ranking: Why Chain-of-Thought Falls Short* `ICLR 2026`  
+  [[Paper](https://arxiv.org/abs/2510.08985)] [[GitHub](https://github.com/EIT-NLP/Direct-Rank)]
 - *Beyond Polarization: The Generative Constraint of Chain-of-Thought in Pointwise Reranking* `arXiv 2026`  
   [[Paper](https://arxiv.org/abs/2608.30398)]
 
@@ -142,7 +143,7 @@ This repository accompanies our survey *Survey of Natural-Language Relevance Rat
 - *Perspectives on Large Language Models for Relevance Judgment* `ICTIR 2023`  
   [[Paper](https://arxiv.org/abs/2304.09161)]
 - **(RankGPT)** *Is ChatGPT Good at Search? Investigating Large Language Models as Re-Ranking Agents* `EMNLP 2023`  
-  [[Paper](https://arxiv.org/abs/2304.09542)]
+  [[Paper](https://arxiv.org/abs/2304.09542)][[GitHub](https://github.com/sunnweiwei/RankGPT)]
 - *Human-Centered Explainability in Interactive Information Systems: A Survey* `arXiv 2025`  
   [[Paper](https://arxiv.org/abs/2507.02300)]
 - **(ERank)** *ERank: Fusing Supervised Fine-Tuning and Reinforcement Learning for Effective and Efficient Text Reranking* `arXiv 2025` <!-- Context pending Core decision; move to the RL and Hybrid section if promoted -->  
