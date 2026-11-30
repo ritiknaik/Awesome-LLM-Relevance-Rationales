@@ -47,7 +47,7 @@ This repository accompanies our survey *Survey of Natural-Language Relevance Rat
 - **(Reason-to-Rank)** *Reason-to-Rank: Distilling Direct and Comparative Reasoning from LLMs for Document Reranking* `SIGIR 2025`  
   [[Paper](https://arxiv.org/abs/2410.05168)] [[GitHub](https://github.com/JoyDajunSpaceCraft/Reason-to-Rank)]
 - **(Rank1)** *Rank1: Test-Time Compute for Reranking in Information Retrieval* `COLM 2025`  
-  [[Paper](https://arxiv.org/abs/2502.18418)] <!-- TODO: add GitHub link (sheet: traces and models released) -->
+  [[Paper](https://arxiv.org/abs/2502.18418)] [[GitHub](https://github.com/orionw/rank1)]
 - **(Rank-K)** *Rank-K: Test-Time Reasoning for Listwise Reranking* `arXiv 2025`  
   [[Paper](https://arxiv.org/abs/2505.14432)] [[GitHub](https://github.com/hltcoe/rank-k)]
 - **(LimRank)** *LimRank: Less is More for Reasoning-Intensive Information Reranking* `EMNLP 2025`  
