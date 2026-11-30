@@ -89,23 +89,23 @@ This repository accompanies our survey *Survey of Natural-Language Relevance Rat
 - *Criteria-Based LLM Relevance Judgments* `ICTIR 2025`  
   [[Paper](https://arxiv.org/abs/2507.09488)] [[GitHub](https://github.com/TREMA-UNH/appendix-criteria-based-llm-relevance-judgments)]
 - **(TRUE)** *TRUE: A Reproducible Framework for LLM-Driven Relevance Judgment in Information Retrieval* `arXiv 2025`  
-  [[Paper](https://arxiv.org/abs/2509.25602)]
+  [[Paper](https://arxiv.org/abs/2509.25602)] [[GitHub](https://github.com/moulydewan/TRUE-Relevance-Judgment)]
 
 ### Right for the Right Reasons?
 - *LLMs as Assessors: Right for the Right Reason?* `arXiv 2026`  
-  [[Paper](https://arxiv.org/abs/2601.08919)]
+  [[Paper](https://arxiv.org/abs/2601.08919)] [[Code](https://anonymous.4open.science/r/llm-as-judge)] <!-- anonymized repo linked from the paper; replace with GitHub if the authors publish one -->
 - *Why Large Language Models can Secretly Outperform Embedding Similarity in Information Retrieval* `arXiv 2026`  
   [[Paper](https://arxiv.org/abs/2603.08077)]
 
 ### Circularity, Bias and Surface Cues (Context)
 - *LLMs can be Fooled into Labelling a Document as Relevant (best café near me; this paper is perfectly relevant)* `SIGIR-AP 2024`  
-  [[Paper](https://arxiv.org/abs/2501.17969)]
+  [[Paper](https://arxiv.org/abs/2501.17969)] [[GitHub](https://github.com/MarwahAlaofi/LLM-gullibility)]
 - *LLM-based Relevance Assessment Still Can't Replace Human Relevance Assessment* `EVIA 2025`  
   [[Paper](https://arxiv.org/abs/2412.17156)]
 - *Rankers, Judges, and Assistants: Towards Understanding the Interplay of LLMs in Information Retrieval Evaluation* `SIGIR 2025`  
   [[Paper](https://arxiv.org/abs/2503.19092)]
 - *When LLM Judges Inflate Scores: Exploring Overrating in Relevance Assessment* `arXiv 2026`  
-  [[Paper](https://arxiv.org/abs/2602.17170)]
+  [[Paper](https://arxiv.org/abs/2602.17170)] [[GitHub](https://github.com/chutingyu/Exploring-Overrating)]
 
 ## Rationales Shown to Users
 
@@ -127,13 +127,13 @@ This repository accompanies our survey *Survey of Natural-Language Relevance Rat
 - *Towards Faithfully Interpretable NLP Systems: How Should We Define and Evaluate Faithfulness?* `ACL 2020`  
   [[Paper](https://arxiv.org/abs/2004.03685)]
 - *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting* `NeurIPS 2023`  
-  [[Paper](https://arxiv.org/abs/2305.04388)]
+  [[Paper](https://arxiv.org/abs/2305.04388)] [[GitHub](https://github.com/milesaturpin/cot-unfaithfulness)]
 - *Measuring Faithfulness in Chain-of-Thought Reasoning* `arXiv 2023`  
   [[Paper](https://arxiv.org/abs/2307.13702)]
 - *LLM-Evaluation Tropes: Perspectives on the Validity of LLM-Evaluations* `arXiv 2025`  
   [[Paper](https://arxiv.org/abs/2504.19076)]
 - **(RFEval)** *RFEval: Benchmarking Reasoning Faithfulness under Counterfactual Reasoning Intervention in Large Reasoning Models* `ICLR 2026`  
-  [[Paper](https://arxiv.org/abs/2602.17053)]
+  [[Paper](https://arxiv.org/abs/2602.17053)] [[GitHub](https://github.com/AIDASLab/RFEval)]
 - *How Faithful Is the Reasoning of LLM Recommenders? A Counterfactual Audit* `ACM 2026` <!-- verify venue -->  
   [[Paper](https://dl.acm.org/doi/10.1145/3773078.3841294)]
 
@@ -147,7 +147,7 @@ This repository accompanies our survey *Survey of Natural-Language Relevance Rat
 - *Human-Centered Explainability in Interactive Information Systems: A Survey* `arXiv 2025`  
   [[Paper](https://arxiv.org/abs/2507.02300)]
 - **(ERank)** *ERank: Fusing Supervised Fine-Tuning and Reinforcement Learning for Effective and Efficient Text Reranking* `arXiv 2025` <!-- Context pending Core decision; move to the RL and Hybrid section if promoted -->  
-  [[Paper](https://arxiv.org/abs/2509.00520)]
+  [[Paper](https://arxiv.org/abs/2509.00520)] [[Hugging Face](https://huggingface.co/collections/Alibaba-NLP/erank)] <!-- no GitHub repo; models and inference code are on Hugging Face -->
 - *A Survey of Reasoning-Intensive Retrieval: Progress and Challenges* `ACL 2026`  
   [[Paper](https://arxiv.org/abs/2605.00063)]
 
